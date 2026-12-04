@@ -3,38 +3,182 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aplicativos D.A.W</title>
-  <link rel="stylesheet" href="/estilo.css">
+  <title>Aplicativos D.A.W — jogos e apps para Android</title>
+  <meta name="description" content="Qual Sumiu?, Cada Coisa no Lugar e Minha Carreira: jogos e apps grátis para Android, na Google Play.">
+  <meta name="theme-color" content="#0E1120">
+  <link rel="icon" href="/img/qual-sumiu.png">
+  <!-- O que aparece ao mandar o link no WhatsApp e nas redes. -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://diogoweitz.github.io/">
+  <meta property="og:title" content="Aplicativos D.A.W">
+  <meta property="og:description" content="Jogos e apps para Android, grátis na Google Play.">
+  <meta property="og:image" content="https://diogoweitz.github.io/img/compartilhar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root {
+      --fundo: #0E1120;
+      --texto: #F2F4FF;
+      --suave: #AEB5D6;
+      --linha: rgba(255, 255, 255, .09);
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--texto);
+      background:
+        radial-gradient(900px 500px at 15% -10%, rgba(108, 76, 255, .35), transparent 60%),
+        radial-gradient(800px 500px at 100% 10%, rgba(28, 160, 150, .22), transparent 60%),
+        var(--fundo);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    a { color: inherit; }
+    .pagina { max-width: 1080px; margin: 0 auto; padding: 56px 20px 40px; }
+
+    header { text-align: center; margin-bottom: 48px; }
+    .selo {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(255, 255, 255, .07); border: 1px solid var(--linha);
+      color: var(--suave); font-size: 14px; letter-spacing: .02em;
+    }
+    h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.1; margin: 18px 0 12px; letter-spacing: -.02em; }
+    h1 span {
+      background: linear-gradient(90deg, #A78BFA, #5EEAD4);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    header p { color: var(--suave); font-size: 18px; max-width: 560px; margin: 0 auto; }
+
+    .apps { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .app {
+      --cor: #6C4CFF;
+      position: relative; overflow: hidden;
+      display: flex; flex-direction: column; gap: 14px;
+      padding: 26px; border-radius: 24px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .025));
+      border: 1px solid var(--linha);
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .app::before {
+      content: ""; position: absolute; inset: -40% -40% auto auto; width: 260px; height: 260px;
+      background: radial-gradient(circle, var(--cor), transparent 70%); opacity: .28; pointer-events: none;
+    }
+    .app:hover { transform: translateY(-4px); border-color: rgba(255, 255, 255, .22); box-shadow: 0 18px 40px -18px var(--cor); }
+    .app img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 10px 24px -10px rgba(0, 0, 0, .6); }
+    .tipo { font-size: 13px; color: var(--suave); text-transform: uppercase; letter-spacing: .08em; }
+    .app h2 { margin: 0; font-size: 24px; line-height: 1.2; }
+    .app p { margin: 0; color: var(--suave); flex: 1; }
+
+    .baixar {
+      display: inline-flex; align-items: center; gap: 12px; align-self: flex-start;
+      padding: 10px 18px 10px 14px; border-radius: 14px; text-decoration: none;
+      background: #000; border: 1px solid rgba(255, 255, 255, .25);
+      transition: background .2s ease;
+    }
+    .baixar:hover, .baixar:focus-visible { background: #1b1b1b; }
+    .baixar svg { width: 26px; height: 26px; flex: none; }
+    .baixar small { display: block; font-size: 11px; line-height: 1.1; opacity: .85; }
+    .baixar strong { display: block; font-size: 18px; line-height: 1.15; font-weight: 600; }
+
+    .em-breve {
+      margin-top: 22px; display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+      padding: 20px 24px; border-radius: 20px; border: 1px dashed rgba(255, 255, 255, .2);
+      background: rgba(255, 255, 255, .03);
+    }
+    .em-breve img { width: 56px; height: 56px; border-radius: 14px; }
+    .em-breve div { flex: 1; min-width: 200px; }
+    .em-breve strong { font-size: 18px; }
+    .em-breve p { margin: 2px 0 0; color: var(--suave); }
+    .etiqueta { font-size: 13px; padding: 4px 12px; border-radius: 999px; background: rgba(94, 234, 212, .12); color: #5EEAD4; }
+
+    footer {
+      margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha);
+      color: var(--suave); font-size: 14px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px;
+    }
+    footer h3 { margin: 0 0 6px; font-size: 14px; color: var(--texto); }
+    footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+    footer a { color: var(--suave); }
+    footer a:hover { color: var(--texto); }
+
+    @media (prefers-reduced-motion: reduce) { .app, .baixar { transition: none; } .app:hover { transform: none; } }
+  </style>
 </head>
 <body>
-<main>
-  <h1>Aplicativos D.A.W</h1>
-  <p class="data">Aplicativos para Android feitos por Diogo André Weitz.</p>
+<div class="pagina">
+  <header>
+    <span class="selo">Grátis para Android</span>
+    <h1>Aplicativos <span>D.A.W</span></h1>
+    <p>Jogos para passar o tempo e apps para organizar a vida, feitos no Brasil.</p>
+  </header>
 
-  <ul class="apps">
-    <li>
-      <strong>Minha Casa Organizada</strong>
-      <span>Contas, compras, tarefas e manutenções da casa, com a família junto.</span>
-      <div class="links"><a href="/minha-casa/privacidade/">Política de privacidade</a> · <a href="/minha-casa/excluir-conta/">Excluir a conta</a></div>
-    </li>
-    <li>
-      <strong>Minha Carreira</strong>
-      <span>O registro dos seus jogos de futebol amador.</span>
-      <div class="links"><a href="/minha-carreira/privacidade/">Política de privacidade</a></div>
-    </li>
-    <li>
-      <strong>Qual Sumiu?</strong>
-      <span>Jogo de memória: descubra o objeto que desapareceu.</span>
-      <div class="links"><a href="https://play.google.com/store/apps/details?id=br.com.dawtech.qualsumiu">Baixar na Google Play</a> · <a href="/qual-sumiu/privacidade/">Política de privacidade</a></div>
-    </li>
-    <li>
-      <strong>Cada Coisa no Lugar</strong>
-      <span>Jogo de organizar: cada objeto no seu canto.</span>
-      <div class="links"><a href="/cada-coisa-no-lugar/privacidade/">Política de privacidade</a></div>
-    </li>
-  </ul>
+  <main>
+    <section class="apps" aria-label="Aplicativos na Google Play">
+      <article class="app" style="--cor:#6C4CFF">
+        <img src="/img/qual-sumiu.png" alt="Ícone do Qual Sumiu?" width="84" height="84">
+        <span class="tipo">Jogo de memória</span>
+        <h2>Qual Sumiu?</h2>
+        <p>Memorize os objetos e descubra qual sumiu. Desafio diário e conquistas!</p>
+        <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.qualsumiu" aria-label="Baixar o Qual Sumiu? na Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z"/><path fill="#FFCE00" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c1.1-.6 1.1-1.8 0-2.4l-3.9-2.2Z"/><path fill="#FF3A44" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.8-6.7-3.4-3.4Z"/><path fill="#00F076" d="M5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12l3.4-3.4L5 1.9Z"/></svg>
+          <span><small>DISPONÍVEL NO</small><strong>Google Play</strong></span>
+        </a>
+      </article>
 
-  <footer>Contato: <a href="mailto:diogo.weitz@gmail.com">diogo.weitz@gmail.com</a></footer>
-</main>
+      <article class="app" style="--cor:#1CA096">
+        <img src="/img/cada-coisa-no-lugar.png" alt="Ícone do Cada Coisa no Lugar" width="84" height="84">
+        <span class="tipo">Quebra-cabeça</span>
+        <h2>Cada Coisa no Lugar</h2>
+        <p>Arrume os objetos: iguais juntos, cada tipo no seu canto. Desafio diário!</p>
+        <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.cadacoisanolugar" aria-label="Baixar o Cada Coisa no Lugar na Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z"/><path fill="#FFCE00" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c1.1-.6 1.1-1.8 0-2.4l-3.9-2.2Z"/><path fill="#FF3A44" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.8-6.7-3.4-3.4Z"/><path fill="#00F076" d="M5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12l3.4-3.4L5 1.9Z"/></svg>
+          <span><small>DISPONÍVEL NO</small><strong>Google Play</strong></span>
+        </a>
+      </article>
+
+      <article class="app" style="--cor:#22C55E">
+        <img src="/img/minha-carreira.png" alt="Ícone do Minha Carreira" width="84" height="84">
+        <span class="tipo">Futebol amador</span>
+        <h2>Minha Carreira</h2>
+        <p>Registre seus jogos, gols e assistências e acompanhe sua carreira no futebol.</p>
+        <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.minhacarreira" aria-label="Baixar o Minha Carreira na Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z"/><path fill="#FFCE00" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c1.1-.6 1.1-1.8 0-2.4l-3.9-2.2Z"/><path fill="#FF3A44" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.8-6.7-3.4-3.4Z"/><path fill="#00F076" d="M5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12l3.4-3.4L5 1.9Z"/></svg>
+          <span><small>DISPONÍVEL NO</small><strong>Google Play</strong></span>
+        </a>
+      </article>
+    </section>
+
+    <section class="em-breve" aria-label="Em breve">
+      <img src="/img/minha-casa.png" alt="Ícone do Minha Casa Organizada" width="56" height="56">
+      <div>
+        <strong>Minha Casa Organizada</strong>
+        <p>Contas, compras, tarefas e manutenções da casa, com a família junto.</p>
+      </div>
+      <span class="etiqueta">Em breve</span>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <h3>Políticas de privacidade</h3>
+      <ul>
+        <li><a href="/qual-sumiu/privacidade/">Qual Sumiu?</a></li>
+        <li><a href="/cada-coisa-no-lugar/privacidade/">Cada Coisa no Lugar</a></li>
+        <li><a href="/minha-carreira/privacidade/">Minha Carreira</a></li>
+        <li><a href="/minha-casa/privacidade/">Minha Casa Organizada</a> · <a href="/minha-casa/excluir-conta/">Excluir a conta</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <ul>
+        <li><a href="mailto:diogo.weitz@gmail.com">diogo.weitz@gmail.com</a></li>
+        <li>D.A.W Soluções em Software</li>
+      </ul>
+    </div>
+  </footer>
+</div>
 </body>
 </html>
