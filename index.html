@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aplicativos D.A.W — jogos e apps para Android</title>
-  <meta name="description" content="Qual Sumiu?, Cada Coisa no Lugar e Minha Carreira: jogos e apps grátis para Android, na Google Play.">
+  <meta name="description" content="Qual Sumiu?, Cada Coisa no Lugar, Minha Carreira e Minha Casa Organizada: jogos e apps grátis para Android, na Google Play.">
   <meta name="theme-color" content="#0E1120">
   <link rel="icon" href="/img/qual-sumiu.png">
   <!-- O que aparece ao mandar o link no WhatsApp e nas redes. -->
@@ -52,7 +52,7 @@
     }
     header p { color: var(--suave); font-size: 18px; max-width: 560px; margin: 0 auto; }
 
-    .apps { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .apps { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
     .app {
       --cor: #6C4CFF;
       position: relative; overflow: hidden;
@@ -149,15 +149,17 @@
           <span><small>DISPONÍVEL NO</small><strong>Google Play</strong></span>
         </a>
       </article>
-    </section>
 
-    <section class="em-breve" aria-label="Em breve">
-      <img src="/img/minha-casa.png" alt="Ícone do Minha Casa Organizada" width="56" height="56">
-      <div>
-        <strong>Minha Casa Organizada</strong>
+      <article class="app" style="--cor:#2F7DE1">
+        <img src="/img/minha-casa.png" alt="Ícone do Minha Casa Organizada" width="84" height="84">
+        <span class="tipo">Casa e família</span>
+        <h2>Minha Casa Organizada</h2>
         <p>Contas, compras, tarefas, manutenção e pets da casa num app só, com a família junto.</p>
-      </div>
-      <span class="etiqueta">Em breve</span>
+        <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.minhacasa" aria-label="Baixar o Minha Casa Organizada na Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z"/><path fill="#FFCE00" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c1.1-.6 1.1-1.8 0-2.4l-3.9-2.2Z"/><path fill="#FF3A44" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.8-6.7-3.4-3.4Z"/><path fill="#00F076" d="M5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12l3.4-3.4L5 1.9Z"/></svg>
+          <span><small>DISPONÍVEL NO</small><strong>Google Play</strong></span>
+        </a>
+      </article>
     </section>
 
     <section class="em-breve" aria-label="Em breve">
