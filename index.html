@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aplicativos D.A.W — jogos e apps para Android</title>
-  <meta name="description" content="Qual Sumiu?, Cada Coisa no Lugar, Minha Carreira e Minha Casa Organizada: jogos e apps grátis para Android, na Google Play.">
+  <meta name="description" content="Qual Sumiu?, Cada Coisa no Lugar, Minha Carreira, Minha Casa Organizada e Orçamento &amp; Recibo: jogos e apps grátis para Android, na Google Play.">
   <meta name="theme-color" content="#0E1120">
   <link rel="icon" href="/img/qual-sumiu.png">
   <!-- O que aparece ao mandar o link no WhatsApp e nas redes. -->
@@ -62,6 +62,8 @@
       border: 1px solid var(--linha);
       transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
     }
+    /* Número ímpar de cartões: o último ocupa a linha inteira. */
+    .app:last-child:nth-child(odd) { grid-column: 1 / -1; }
     .app::before {
       content: ""; position: absolute; inset: -40% -40% auto auto; width: 260px; height: 260px;
       background: radial-gradient(circle, var(--cor), transparent 70%); opacity: .28; pointer-events: none;
@@ -82,17 +84,6 @@
     .baixar svg { width: 26px; height: 26px; flex: none; }
     .baixar small { display: block; font-size: 11px; line-height: 1.1; opacity: .85; }
     .baixar strong { display: block; font-size: 18px; line-height: 1.15; font-weight: 600; }
-
-    .em-breve {
-      margin-top: 22px; display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
-      padding: 20px 24px; border-radius: 20px; border: 1px dashed rgba(255, 255, 255, .2);
-      background: rgba(255, 255, 255, .03);
-    }
-    .em-breve img { width: 56px; height: 56px; border-radius: 14px; }
-    .em-breve div { flex: 1; min-width: 200px; }
-    .em-breve strong { font-size: 18px; }
-    .em-breve p { margin: 2px 0 0; color: var(--suave); }
-    .etiqueta { font-size: 13px; padding: 4px 12px; border-radius: 999px; background: rgba(94, 234, 212, .12); color: #5EEAD4; }
 
     footer {
       margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--linha);
@@ -160,15 +151,17 @@
           <span><small>DISPONÍVEL NO</small><strong>Google Play</strong></span>
         </a>
       </article>
-    </section>
 
-    <section class="em-breve" aria-label="Em breve">
-      <img src="/img/orcamento-recibo.png" alt="Ícone do Orçamento &amp; Recibo" width="56" height="56">
-      <div>
-        <strong>Orçamento &amp; Recibo</strong>
-        <p>Orçamento e recibo em PDF com Pix, prontos para o WhatsApp. Para autônomo e MEI.</p>
-      </div>
-      <span class="etiqueta">Em breve</span>
+      <article class="app" style="--cor:#F97316">
+        <img src="/img/orcamento-recibo.png" alt="Ícone do Orçamento &amp; Recibo" width="84" height="84">
+        <span class="tipo">Autônomo e MEI</span>
+        <h2>Orçamento &amp; Recibo</h2>
+        <p>Orçamento e recibo em PDF com Pix, prontos para o WhatsApp. Sem cadastro e sem internet.</p>
+        <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.orcamentorecibo" aria-label="Baixar o Orçamento &amp; Recibo na Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z"/><path fill="#FFCE00" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c1.1-.6 1.1-1.8 0-2.4l-3.9-2.2Z"/><path fill="#FF3A44" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.8-6.7-3.4-3.4Z"/><path fill="#00F076" d="M5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12l3.4-3.4L5 1.9Z"/></svg>
+          <span><small>DISPONÍVEL NO</small><strong>Google Play</strong></span>
+        </a>
+      </article>
     </section>
   </main>
 
