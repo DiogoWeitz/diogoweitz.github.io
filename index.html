@@ -91,7 +91,7 @@
     .apps { display: grid; gap: 12px; }
     .app {
       position: relative; display: grid; gap: 12px; align-items: center;
-      grid-template: "icone nome" auto "texto texto" 1fr "selos selos" auto "botao botao" auto / auto minmax(0, 1fr);
+      grid-template: "icone nome" auto "texto texto" auto "prova prova" auto "selos selos" auto "botao botao" auto / auto minmax(0, 1fr);
       padding: 16px; border-radius: 18px; background: var(--cartao); border: 1px solid var(--linha);
       transition: transform .2s ease, border-color .2s ease;
     }
@@ -162,8 +162,7 @@
     .acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
     .cta-principal{display:inline-flex;align-items:center;gap:10px;background:#2563EB;color:#fff;font-weight:700;padding:14px 22px;border-radius:999px;text-decoration:none}
     .cta-principal:hover{background:#1D4ED8}
-    .captura{width:100%;height:180px;object-fit:cover;object-position:center 30%;border-radius:14px;border:1px solid var(--linha)}
-    .prova{color:var(--suave);font-size:.92rem}
+    .app .prova{grid-area:prova;align-self:start;color:var(--suave);font-size:.92rem;line-height:1.5}
   </style>
   <!-- Analytics: cole aqui o script do Plausible/GA4 quando a conta for criada (pendência do Diogo). Nenhum ID inserido ainda. -->
 </head>
@@ -209,7 +208,6 @@
       <div class="apps">
         <article class="app" style="--cor:#3B82F6">
           <img src="/img/minha-casa.png" alt="Ícone do Minha Casa Organizada" width="64" height="64">
-          <img class="captura" src="https://i.ytimg.com/vi/yRP5iFQSJNI/hqdefault.jpg" alt="Tela do Minha Casa Organizada" loading="lazy" width="480" height="360">
           <div class="nome">
             <span class="tipo">Casa e família</span>
             <h3>Minha Casa Organizada</h3>
@@ -223,7 +221,6 @@
         </article>
         <article class="app" style="--cor:#F97316">
           <img src="/img/orcamento-recibo.png" alt="Ícone do Orçamento &amp; Recibo" width="64" height="64">
-          <img class="captura" src="https://i.ytimg.com/vi/dxgQIG4yTIE/hqdefault.jpg" alt="Tela do Orçamento e Recibo" loading="lazy" width="480" height="360">
           <div class="nome">
             <span class="tipo">Autônomo e MEI</span>
             <h3>Orçamento &amp; Recibo</h3>
@@ -237,7 +234,6 @@
         </article>
         <article class="app" style="--cor:#22C55E">
           <img src="/img/minha-carreira.png" alt="Ícone do Minha Carreira" width="64" height="64">
-          <img class="captura" src="https://i.ytimg.com/vi/8_wy1fQihpA/hqdefault.jpg" alt="Tela do Minha Carreira: Gols e Pelada" loading="lazy" width="480" height="360">
           <div class="nome">
             <span class="tipo">Futebol amador</span>
             <h3>Minha Carreira: Gols e Pelada</h3>
@@ -260,7 +256,6 @@
       <div class="apps">
         <article class="app" style="--cor:#7C5CFF">
           <img src="/img/qual-sumiu.png" alt="Ícone do Qual Sumiu?" width="64" height="64">
-          <img class="captura" src="https://i.ytimg.com/vi/nWKFW4ZaVSY/hqdefault.jpg" alt="Tela do Qual Sumiu?" loading="lazy" width="480" height="360">
           <div class="nome">
             <span class="tipo">Jogo de memória</span>
             <h3>Qual Sumiu?</h3>
@@ -274,7 +269,6 @@
         </article>
         <article class="app" style="--cor:#1CA096">
           <img src="/img/cada-coisa-no-lugar.png" alt="Ícone do Cada Coisa: Jogo de Organizar" width="64" height="64">
-          <img class="captura" src="https://i.ytimg.com/vi/9SCybYMSfMk/hqdefault.jpg" alt="Tela do Cada Coisa: Jogo de Organizar" loading="lazy" width="480" height="360">
           <div class="nome">
             <span class="tipo">Quebra-cabeça</span>
             <h3>Cada Coisa: Jogo de Organizar</h3>
