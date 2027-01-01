@@ -57,11 +57,11 @@
     .topo nav a { padding: 10px 8px; font-size: 14px; color: var(--suave); text-decoration: none; }
     .topo nav a:hover { color: var(--texto); }
 
-    @media (max-width: 420px) {
-      .topo .largura { gap: 8px; }
+    @media (max-width: 480px) {
+      .topo .largura { flex-wrap: wrap; height: auto; padding-top: 8px; padding-bottom: 4px; gap: 2px 8px; }
       .logo { font-size: 15px; }
       .topo nav { margin-right: -5px; }
-      .topo nav a { padding: 12px 5px; font-size: 13px; }
+      .topo nav a { padding: 8px 5px; font-size: 13px; }
     }
 
     /* Abertura */
@@ -163,6 +163,9 @@
     .cta-principal{display:inline-flex;align-items:center;gap:10px;background:#2563EB;color:#fff;font-weight:700;padding:14px 22px;border-radius:999px;text-decoration:none}
     .cta-principal:hover{background:#1D4ED8}
     .app .prova{grid-area:prova;align-self:start;color:var(--suave);font-size:.92rem;line-height:1.5}
+    .app .icone-sistema{grid-area:icone;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:14px;font-size:28px;background:color-mix(in srgb,var(--cor) 18%,transparent);border:1px solid color-mix(in srgb,var(--cor) 45%,transparent)}
+    @media (min-width:700px){.app .icone-sistema{width:64px;height:64px;border-radius:16px;font-size:32px}}
+    .oferta{margin-top:16px;max-width:44em;color:var(--suave);font-size:16px;line-height:1.55}
   </style>
   <!-- Analytics: cole aqui o script do Plausible/GA4 quando a conta for criada (pendência do Diogo). Nenhum ID inserido ainda. -->
 </head>
@@ -175,6 +178,7 @@
     <nav aria-label="Seções">
       <a href="#aplicativos">Aplicativos</a>
       <a href="#jogos">Jogos</a>
+      <a href="#sistemas">Sistemas</a>
       <a href="#sobre">Sobre</a>
     </nav>
   </div>
@@ -281,6 +285,27 @@
           </a>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="secao" id="sistemas" aria-labelledby="titulo-sistemas">
+    <div class="largura">
+      <h2 id="titulo-sistemas">Sistemas web</h2>
+      <p class="resumo">Plataformas no ar, com usuários e assinantes.</p>
+      <div class="apps">
+        <article class="app" style="--cor:#F59E0B">
+          <span class="icone-sistema" aria-hidden="true">🚛</span>
+          <div class="nome">
+            <span class="tipo">Recrutamento · SaaS</span>
+            <h3>Empregos Motoristas</h3>
+          </div>
+          <p>Plataforma de recrutamento de motoristas profissionais: empresas publicam vagas, motoristas se candidatam, com planos de assinatura e área do cliente.</p>
+          <ul class="selos"><li>Plataforma no ar</li><li>Planos de assinatura</li><li>Área do cliente</li></ul>
+          <a class="baixar" href="https://www.empregosmotoristas.com.br/" aria-label="Conhecer a plataforma Empregos Motoristas">Conhecer a plataforma</a>
+        </article>
+      </div>
+      <p class="oferta">Também construo sistemas web sob medida para empresas — do painel interno à plataforma com assinantes.</p>
+      <!-- Contato: inserir aqui o canal escolhido pelo Diogo (e-mail profissional ou LinkedIn). Nenhum canal inserido ainda. -->
     </div>
   </section>
 
