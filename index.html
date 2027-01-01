@@ -158,7 +158,14 @@
       .app, .baixar, .youtube { transition: none; }
       .app:hover { transform: none; }
     }
+
+    .acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+    .cta-principal{display:inline-flex;align-items:center;gap:10px;background:#2563EB;color:#fff;font-weight:700;padding:14px 22px;border-radius:999px;text-decoration:none}
+    .cta-principal:hover{background:#1D4ED8}
+    .captura{width:100%;height:180px;object-fit:cover;object-position:center 30%;border-radius:14px;border:1px solid var(--linha)}
+    .prova{color:var(--suave);font-size:.92rem}
   </style>
+  <!-- Analytics: cole aqui o script do Plausible/GA4 quando a conta for criada (pendência do Diogo). Nenhum ID inserido ainda. -->
 </head>
 <body id="inicio">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="play" viewBox="0 0 24 24"><path fill="#00D7FE" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z"/><path fill="#FFCE00" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c1.1-.6 1.1-1.8 0-2.4l-3.9-2.2Z"/><path fill="#FF3A44" d="M13.4 12 3.6 22.2c.4.2.9.2 1.4-.1l11.8-6.7-3.4-3.4Z"/><path fill="#00F076" d="M5 1.9c-.5-.3-1-.3-1.4-.1L13.4 12l3.4-3.4L5 1.9Z"/></symbol></svg>
@@ -180,10 +187,13 @@
       <span class="selo">👨🏻‍💻 Programador · apps e sistemas</span>
       <h1>Apps Android que resolvem o dia a dia de verdade</h1>
       <p class="chamada">Apps simples e diretos. A maioria sem cadastro e funcionando até sem internet.</p>
-      <a class="youtube" href="https://www.youtube.com/@diogoweitz">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0033"/><path fill="#fff" d="m10 8.5 6 3.5-6 3.5z"/></svg>
-        Canal no YouTube
-      </a>
+      <div class="acoes">
+        <a class="cta-principal" href="#aplicativos">Ver os aplicativos ↓</a>
+        <a class="youtube" href="https://www.youtube.com/@diogoweitz">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#FF0033"/><path fill="#fff" d="m10 8.5 6 3.5-6 3.5z"/></svg>
+          Canal no YouTube
+        </a>
+      </div>
       <ul class="numeros">
         <li><strong>5</strong><span>apps publicados</span></li>
         <li><strong>260+</strong><span>pessoas usando</span></li>
@@ -199,37 +209,43 @@
       <div class="apps">
         <article class="app" style="--cor:#3B82F6">
           <img src="/img/minha-casa.png" alt="Ícone do Minha Casa Organizada" width="64" height="64">
+          <img class="captura" src="https://i.ytimg.com/vi/yRP5iFQSJNI/hqdefault.jpg" alt="Tela do Minha Casa Organizada" loading="lazy" width="480" height="360">
           <div class="nome">
             <span class="tipo">Casa e família</span>
             <h3>Minha Casa Organizada</h3>
           </div>
           <p>Contas, compras, tarefas, manutenção e pets num app só, com a família junto.</p>
           <ul class="selos"><li>5,0 ★ na Play</li><li>Grátis</li><li>Casa compartilhada</li></ul>
-          <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.minhacasa" aria-label="Baixar no Google Play: Minha Casa Organizada">
+          <p class="prova">5,0 ★ na Play · 185+ pessoas usando · Grátis solo; Plano Casa R$ 9,90/mês ou R$ 79,90/ano</p>
+          <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.minhacasa&referrer=utm_source%3Dsite" aria-label="Baixar no Google Play: Minha Casa Organizada">
             <svg aria-hidden="true"><use href="#play"/></svg>Baixar no Google Play
           </a>
         </article>
         <article class="app" style="--cor:#F97316">
           <img src="/img/orcamento-recibo.png" alt="Ícone do Orçamento &amp; Recibo" width="64" height="64">
+          <img class="captura" src="https://i.ytimg.com/vi/dxgQIG4yTIE/hqdefault.jpg" alt="Tela do Orçamento e Recibo" loading="lazy" width="480" height="360">
           <div class="nome">
             <span class="tipo">Autônomo e MEI</span>
             <h3>Orçamento &amp; Recibo</h3>
           </div>
           <p>Orçamento e recibo em PDF com QR Code Pix em menos de 1 minuto, direto no WhatsApp do cliente. Sem cadastro e sem internet.</p>
           <ul class="selos"><li>Novo</li><li>Grátis e ilimitado</li><li>Offline</li></ul>
-          <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.orcamentorecibo" aria-label="Baixar no Google Play: Orçamento &amp; Recibo">
+          <p class="prova">5,0 ★ na Play · Grátis e ilimitado, sem cadastro</p>
+          <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.orcamentorecibo&referrer=utm_source%3Dsite" aria-label="Baixar no Google Play: Orçamento &amp; Recibo">
             <svg aria-hidden="true"><use href="#play"/></svg>Baixar no Google Play
           </a>
         </article>
         <article class="app" style="--cor:#22C55E">
           <img src="/img/minha-carreira.png" alt="Ícone do Minha Carreira" width="64" height="64">
+          <img class="captura" src="https://i.ytimg.com/vi/8_wy1fQihpA/hqdefault.jpg" alt="Tela do Minha Carreira: Gols e Pelada" loading="lazy" width="480" height="360">
           <div class="nome">
             <span class="tipo">Futebol amador</span>
-            <h3>Minha Carreira</h3>
+            <h3>Minha Carreira: Gols e Pelada</h3>
           </div>
           <p>Registre jogos, gols e assistências e acompanhe sua evolução no futebol amador, futsal e society.</p>
           <ul class="selos"><li>Grátis</li><li>Offline</li><li>Sem cadastro</li></ul>
-          <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.minhacarreira" aria-label="Baixar no Google Play: Minha Carreira">
+          <p class="prova">5,0 ★ na Play · 39+ pessoas usando · Grátis</p>
+          <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.minhacarreira&referrer=utm_source%3Dsite" aria-label="Baixar no Google Play: Minha Carreira: Gols e Pelada">
             <svg aria-hidden="true"><use href="#play"/></svg>Baixar no Google Play
           </a>
         </article>
@@ -244,25 +260,29 @@
       <div class="apps">
         <article class="app" style="--cor:#7C5CFF">
           <img src="/img/qual-sumiu.png" alt="Ícone do Qual Sumiu?" width="64" height="64">
+          <img class="captura" src="https://i.ytimg.com/vi/nWKFW4ZaVSY/hqdefault.jpg" alt="Tela do Qual Sumiu?" loading="lazy" width="480" height="360">
           <div class="nome">
             <span class="tipo">Jogo de memória</span>
             <h3>Qual Sumiu?</h3>
           </div>
           <p>Memorize os objetos e descubra qual sumiu. Com desafio diário e conquistas.</p>
           <ul class="selos"><li>5,0 ★ na Play</li><li>Desafio diário</li><li>Grátis</li></ul>
-          <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.qualsumiu" aria-label="Baixar no Google Play: Qual Sumiu?">
+          <p class="prova">5,0 ★ na Play · 22+ pessoas usando · Grátis</p>
+          <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.qualsumiu&referrer=utm_source%3Dsite" aria-label="Baixar no Google Play: Qual Sumiu?">
             <svg aria-hidden="true"><use href="#play"/></svg>Baixar no Google Play
           </a>
         </article>
         <article class="app" style="--cor:#1CA096">
-          <img src="/img/cada-coisa-no-lugar.png" alt="Ícone do Cada Coisa no Lugar" width="64" height="64">
+          <img src="/img/cada-coisa-no-lugar.png" alt="Ícone do Cada Coisa: Jogo de Organizar" width="64" height="64">
+          <img class="captura" src="https://i.ytimg.com/vi/9SCybYMSfMk/hqdefault.jpg" alt="Tela do Cada Coisa: Jogo de Organizar" loading="lazy" width="480" height="360">
           <div class="nome">
             <span class="tipo">Quebra-cabeça</span>
-            <h3>Cada Coisa no Lugar</h3>
+            <h3>Cada Coisa: Jogo de Organizar</h3>
           </div>
           <p>Arrume os objetos: iguais juntos, cada tipo no seu canto. Com desafio diário.</p>
           <ul class="selos"><li>5,0 ★ na Play</li><li>Desafio diário</li><li>Grátis</li></ul>
-          <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.cadacoisanolugar" aria-label="Baixar no Google Play: Cada Coisa no Lugar">
+          <p class="prova">5,0 ★ na Play · 18+ pessoas usando · Grátis</p>
+          <a class="baixar" href="https://play.google.com/store/apps/details?id=br.com.dawtech.cadacoisanolugar&referrer=utm_source%3Dsite" aria-label="Baixar no Google Play: Cada Coisa: Jogo de Organizar">
             <svg aria-hidden="true"><use href="#play"/></svg>Baixar no Google Play
           </a>
         </article>
